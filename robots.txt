@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jonathanromero15.github.io/ingservis/sitemap.xml
